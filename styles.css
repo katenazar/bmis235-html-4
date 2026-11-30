@@ -169,3 +169,10 @@ h1 {
     color: #000435;
     font-weight: bold;
 }
+
+center all lists 
+ul, ol {
+   text-align: center;
+   list-style-position: inside;
+   padding-lift: 0;
+}
