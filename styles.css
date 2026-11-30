@@ -170,9 +170,10 @@ h1 {
     font-weight: bold;
 }
 
-center all lists 
+/*CENTER ALL LISTS*/
 ul, ol {
    text-align: center;
    list-style-position: inside;
-   padding-lift: 0;
+   padding-left: 0;
+   margin-left: 0;
 }
