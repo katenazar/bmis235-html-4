@@ -1,5 +1,5 @@
 # HTML-4: YOUR SITE NAME
-**By:** YOUR NAME (YOUR-GU-USERNAME)
+**By:** Kate Nazar (KNazar)
 **Live site:** YOUR LIVE LINK
 
 ## My path
