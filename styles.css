@@ -195,4 +195,19 @@ ul ol {
 .flavour-list li {
     padding: 4px 0;
 }
+/* DECORATIVE LINES UNDER HEADINGS */
+h1 {
+    text-align: center;
+    position: relative;
+    padding-bottom: 12px;
+}
 
+h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background-color: #000435;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
