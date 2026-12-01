@@ -183,12 +183,11 @@ ul ol {
     margin: 0 10px;
 }
 
-
-/* ALL FLAVOURS PAGE - CENTERED LIST */
+/* ALL FLAVOURS PAGE */
 .flavour-list {
-    display: table;
+    width: fit-content;
     margin: 25px auto;
-    padding-left: 25px;
+    padding-left: 30px;
     text-align: left;
     line-height: 1.8;
 }
