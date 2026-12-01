@@ -188,12 +188,11 @@ ul ol {
 .flavour-list {
     display: table;
     margin: 25px auto;
-    padding-left: 30px;
+    padding-left: 25px;
     text-align: left;
-    line-height: 1.6;
+    line-height: 1.8;
 }
 
 .flavour-list li {
-    padding: 3px 0;
+    padding: 4px 0;
 }
-
